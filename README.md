@@ -5,7 +5,7 @@
 **A pure-skill 3D miniature diorama seek-and-find game built entirely with Three.js, vanilla ES modules, procedural PBR graphics, and Web Audio synthesis — zero external assets, zero build step.**
 
 <p>
-  <a href="https://intensitystudios.github.io/Find-Marco-Gemini-4-Neon-Extra-High-with-Three.js-Skills/">
+  <a href="https://intensitystudios.github.io/Find-Marco-Gemini-4-Neon-Extra-with-Three.js-Skills-/">
     <img src="https://img.shields.io/badge/▶_PLAY_FIND_MARCO-20d982?style=for-the-badge&logoColor=0b1220&labelColor=131c2e" alt="Play Find Marco" height="44" />
   </a>
 </p>
@@ -124,6 +124,8 @@ Because the game uses ES modules, serve the root directory with any static HTTP 
 python3 -m http.server 8000
 ```
 
+Then open `http://localhost:8000` in your browser.
+
 ---
 
 ## ✨ Credits
@@ -132,7 +134,7 @@ Made by **[Intensity Studios](https://github.com/IntensityStudios)**
 
 <div align="center">
   <br />
-  <a href="https://intensitystudios.github.io/Find-Marco-Gemini-4-Neon-Extra-High-with-Three.js-Skills/">
+  <a href="https://intensitystudios.github.io/Find-Marco-Gemini-4-Neon-Extra-with-Three.js-Skills-/">
     <img src="https://img.shields.io/badge/▶_PLAY_NOW_ON_GITHUB_PAGES-e8b948?style=for-the-badge&logoColor=0b1220&labelColor=131c2e" alt="Play Now on GitHub Pages" height="40" />
   </a>
 </div>
